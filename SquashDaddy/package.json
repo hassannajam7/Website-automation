@@ -1,0 +1,20 @@
+{
+  "name": "squash-daddy-cypress-tests",
+  "version": "1.0.0",
+  "description": "Cypress E2E test suites for the Squash Daddy app (signup, coach and parent sides)",
+  "scripts": {
+    "cy:open": "cypress open",
+    "test": "cypress run",
+    "test:signup": "cypress run --spec \"cypress/e2e/signup-side/**\"",
+    "test:coach": "cypress run --spec \"cypress/e2e/coach-side/**\"",
+    "test:parent": "cypress run --spec \"cypress/e2e/parent-side/**\""
+  },
+  "license": "ISC",
+  "dependencies": {
+    "cypress": "^15.13.1",
+    "cypress-real-events": "^1.15.0"
+  },
+  "devDependencies": {
+    "cypress-plugin-tab": "^2.0.0"
+  }
+}

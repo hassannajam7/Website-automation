@@ -1,0 +1,17 @@
+{
+  "name": "tomarket-cypress-tests",
+  "version": "1.0.0",
+  "description": "Cypress E2E test suites for the ToMarket app (staging)",
+  "scripts": {
+    "cy:open": "cypress open",
+    "test": "cypress run"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "cypress": "^15.13.1",
+    "cypress-real-events": "^1.15.0"
+  },
+  "devDependencies": {
+    "cypress-plugin-tab": "^2.0.0"
+  }
+}

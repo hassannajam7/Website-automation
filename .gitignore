@@ -1,0 +1,11 @@
+# Only the Tomarket and SquashDaddy test suites go to GitHub
+/*
+!/.gitignore
+!/README.md
+!/Tomarket/
+!/SquashDaddy/
+node_modules/
+cypress/screenshots/
+cypress/videos/
+cypress/downloads/
+.DS_Store
