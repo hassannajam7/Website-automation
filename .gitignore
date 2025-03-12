@@ -4,6 +4,7 @@
 !/README.md
 !/Tomarket/
 !/SquashDaddy/
+!/Playwright-Python/
 node_modules/
 cypress/screenshots/
 cypress/videos/
