@@ -1,6 +1,6 @@
-# Website Automation – Cypress & Playwright E2E Test Suites
+# Website Automation – Cypress E2E Test Suites
 
-End-to-end UI test automation for two real-world web apps, written twice: in JavaScript with [Cypress](https://www.cypress.io/) and in Python with [Playwright](https://playwright.dev/python/). Each version the suites cover **600+ test cases** across login, signup, dashboards, payments and multi-step forms, including positive, negative, edge-case, accessibility and responsive checks.
+End-to-end UI test automation for two real-world web apps, written in JavaScript with [Cypress](https://www.cypress.io/). Together the suites the suites cover **600+ test cases** across login, signup, dashboards, payments and multi-step forms, including positive, negative, edge-case, accessibility and responsive checks.
 
 ## Projects
 
@@ -8,7 +8,6 @@ End-to-end UI test automation for two real-world web apps, written twice: in Jav
 | --- | --- | --- | --- |
 | [Tomarket](Tomarket) | ToMarket web app | Sign-in page (UI, field validation, remember me, forgot password, keyboard navigation, security, responsive), admin authentication and distributor flows | ~45 |
 | [SquashDaddy](SquashDaddy) | Squash Daddy – coaching & club management | Parent signup (multi-step with child profiles), login, and the full coach side: dashboard, inbox, athletes, schedule, programs, invoices, payouts, Stripe banner, API and accessibility checks | ~560 |
-| [Playwright-Python](Playwright-Python) | Both apps above | The same Tomarket and Squash Daddy test cases rewritten with Playwright + pytest | 611 |
 
 ## Highlights
 
@@ -20,12 +19,11 @@ End-to-end UI test automation for two real-world web apps, written twice: in Jav
 
 ## Tech stack
 
-- **Cypress:** Cypress 15 · JavaScript · `cypress-real-events` · `cypress-plugin-tab`
-- **Playwright:** Playwright · Python · pytest · pytest-playwright
+Cypress 15 · JavaScript · `cypress-real-events` · `cypress-plugin-tab`
 
 ## Running the tests
 
-Tomarket and SquashDaddy are standalone Cypress projects:
+Each folder is a standalone Cypress project:
 
 ```bash
 cd Tomarket            # or SquashDaddy
@@ -35,4 +33,4 @@ npm run cy:open        # interactive runner
 npm test               # headless run
 ```
 
-For the Playwright + Python suites, see [Playwright-Python/README.md](Playwright-Python/README.md).
+The same test cases are also available in Python with Playwright: [playwright-python-e2e-automation](https://github.com/hassannajam7/playwright-python-e2e-automation).
